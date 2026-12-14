@@ -1,0 +1,29 @@
+name: unpack
+on:
+  push:
+    paths: ['.github/workflows/unpack.yml']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack source
+        run: |
+          cat bundle.tar.part* > /tmp/bundle.tar
+          echo "01e704f5e3582baf66633a13030b6099d4cce5c193dc4f6848ce29cb58d86ad3  /tmp/bundle.tar" | sha256sum -c -
+          mkdir -p /tmp/b && tar -xf /tmp/bundle.tar -C /tmp/b
+          git rm -q bundle.tar.part*
+          unzip -oq /tmp/b/src.zip -d .
+          git config user.name "Рихсибоев Шохрух"
+          git config user.email "rshokhrukh-sketch@users.noreply.github.com"
+          git add -A
+          git commit -qm "AR практические работы: Roomify AR и AR Treasure Hunt"
+          git push
+      - name: Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create roomify-v1.0 /tmp/b/ROOMIFY_AR.apk --title "Roomify AR — APK" --notes "Приложение Roomify AR для Android 10+ (ARM64), нужен телефон с поддержкой ARCore."
+          gh release create game-v1.0 /tmp/b/AR_TREASURE_HUNT.apk --title "AR Treasure Hunt — APK" --notes "Игра AR Treasure Hunt для Android 10+ (ARM64), нужен телефон с поддержкой ARCore."
