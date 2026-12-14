@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd23e46a904377b46bb5c7569b108530, type: 3}
+  m_Name: sofa
+  m_EditorClassIdentifier: Assembly-CSharp::Roomify.ARObjectData
+  id: sofa
+  displayName: "\u0414\u0438\u0432\u0430\u043D"
+  englishName: Sofa
+  category: 0
+  prefab: {fileID: 6144316137404299483, guid: fbbb40aad9884434fb65f9875911feb8, type: 3}
+  thumbnail: {fileID: 21300000, guid: 43bceb5778ad9614994adc627a7d4820, type: 3}
+  dimensionsCm: {x: 192, y: 90, z: 80}
+  minScale: 0.5
+  maxScale: 2

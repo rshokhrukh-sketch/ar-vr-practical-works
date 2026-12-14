@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fc24775765dd9c448f3ee01562b3938, type: 3}
+  m_Name: RoomifyTheme
+  m_EditorClassIdentifier: Assembly-CSharp::ARPractice.Common.UITheme
+  regular: {fileID: 12800000, guid: 100e72042b201e14ab8dbc78cde6ea06, type: 3}
+  semibold: {fileID: 12800000, guid: 16a5cdbb01c51734980a625b90e76a8d, type: 3}
+  bold: {fileID: 12800000, guid: 0c5129445f801ba4186a183189a13512, type: 3}
+  rr40: {fileID: 21300000, guid: 12fc2c152cb9d8a459b27da6adae9d5d, type: 3}
+  rr24: {fileID: 21300000, guid: f17af246eacd4ab418ae9684ebd78f00, type: 3}
+  rr12: {fileID: 21300000, guid: fa9727b2b4df3b046a18ca7a78d85fb2, type: 3}
+  circle: {fileID: 21300000, guid: 6a72405d1baca0943ae4732da99d872b, type: 3}
+  fade: {fileID: 21300000, guid: bb131a6d5933d4d468e6e2cf1ede4ad2, type: 3}
+  glow: {fileID: 21300000, guid: c2622c5667c000948936e429b6da2394, type: 3}
+  icons:
+  - {fileID: 21300000, guid: 6fc924f1c013ef24a80b36632d7ba0e4, type: 3}
+  - {fileID: 21300000, guid: 766dd4de69ba86544864fce676a304fa, type: 3}
+  - {fileID: 21300000, guid: e33c1d610127ab742aa80f4e33f001a0, type: 3}
+  - {fileID: 21300000, guid: ed683c80612882f4785c3bd62dcf810f, type: 3}
+  - {fileID: 21300000, guid: 77cf6665797bc514b8539935ecd2be6d, type: 3}
+  - {fileID: 21300000, guid: 4b8f0f8d2e0c18946862ff6cc010a30a, type: 3}
+  - {fileID: 21300000, guid: 351cc0ab0528b7440b68353e6d4bf08d, type: 3}
+  - {fileID: 21300000, guid: 4f99ec677340f174682209b3765be936, type: 3}
+  - {fileID: 21300000, guid: ce52baf7249649e46976a65869f9bbf7, type: 3}
+  - {fileID: 21300000, guid: d7d53d62c37a05543bef39e681ec2f06, type: 3}
+  - {fileID: 21300000, guid: 41e2588035aa046418e5d8e544d87056, type: 3}
+  - {fileID: 21300000, guid: d3251f6d5d14caa49a9bf43b5cb1b5bb, type: 3}
+  - {fileID: 21300000, guid: af8f300dd73f945479f78a233cb99211, type: 3}
+  - {fileID: 21300000, guid: 2559cf7756c8d7248b888ff32bc35deb, type: 3}
+  - {fileID: 21300000, guid: c6634924eccdfdb4fba725d51b0d49f9, type: 3}
+  - {fileID: 21300000, guid: 3d7b5884fdca42c44879009059920889, type: 3}
+  - {fileID: 21300000, guid: e41c4776098386e418493f7b4f3bdece, type: 3}
+  - {fileID: 21300000, guid: c63992009e95a7c43bc6041492c56622, type: 3}
+  - {fileID: 21300000, guid: 47b208d6711e1c84e9380714d25f8a92, type: 3}
+  - {fileID: 21300000, guid: f35ba9ae4a5a84943a807f5f66c7ef4b, type: 3}
+  - {fileID: 21300000, guid: 6c782e112f2ede046a7a1fb23e0c9f1d, type: 3}
+  - {fileID: 21300000, guid: fae0ab6fdebc20b4684b6d622100c05c, type: 3}
+  - {fileID: 21300000, guid: cf06ce55ee2be924cbb4bf800d206394, type: 3}
+  - {fileID: 21300000, guid: 0cd7bbd37c49814488598abff8eb7405, type: 3}
+  - {fileID: 21300000, guid: e5130c1c5962f734c96ec08cfc93fee9, type: 3}
+  - {fileID: 21300000, guid: aef9ba2890658bc41a398f042ce504f8, type: 3}
+  - {fileID: 21300000, guid: beb1118aa96f5384288d5582edfb8311, type: 3}
+  - {fileID: 21300000, guid: dc03ef601e55831428cb685b1f413bf7, type: 3}
+  - {fileID: 21300000, guid: 410600bf4a67ed84cb8ac6105490a414, type: 3}
+  - {fileID: 21300000, guid: 5f27c9ce2ee453e42ae72e6ccce70edd, type: 3}
+  - {fileID: 21300000, guid: fa892dc4e421b2742a2b3387dd0ec33b, type: 3}
+  - {fileID: 21300000, guid: 4dbb70f13915afd4f99a68808810e4c5, type: 3}
+  background: {r: 0.95686275, g: 0.9372549, b: 0.9019608, a: 1}
+  surface: {r: 1, g: 0.99215686, b: 0.9764706, a: 1}
+  surfaceAlt: {r: 0.91764706, g: 0.8862745, b: 0.8352941, a: 1}
+  text: {r: 0.16862746, g: 0.16862746, b: 0.18039216, a: 1}
+  textMuted: {r: 0.41960785, g: 0.4, b: 0.37254903, a: 1}
+  primary: {r: 0.16862746, g: 0.16862746, b: 0.18039216, a: 1}
+  onPrimary: {r: 1, g: 1, b: 1, a: 1}
+  accent: {r: 0.65882355, g: 0.4745098, b: 0.30980393, a: 1}
+  danger: {r: 0.72156864, g: 0.2901961, b: 0.20784314, a: 1}
+  overlay: {r: 0.1, g: 0.09, b: 0.08, a: 0.45}

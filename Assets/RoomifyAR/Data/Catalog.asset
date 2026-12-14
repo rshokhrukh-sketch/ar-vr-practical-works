@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ff60ae3aa85f624ea69d51c92d71791, type: 3}
+  m_Name: Catalog
+  m_EditorClassIdentifier: Assembly-CSharp::Roomify.ARCatalogData
+  items:
+  - {fileID: 11400000, guid: 378863f008bc73c458e09615f08b090b, type: 2}
+  - {fileID: 11400000, guid: 54a82fcb19edd294889471d23de039bd, type: 2}
+  - {fileID: 11400000, guid: 4f761e2e5b7149646a6687a44e9b0005, type: 2}
+  - {fileID: 11400000, guid: 7cbf3a7a47c30d14c8bbd37dc00243ec, type: 2}
+  - {fileID: 11400000, guid: bf1e46986954957488d83be0df71aa41, type: 2}
+  - {fileID: 11400000, guid: 4b29b49daa8ca804c86f9b4abc9daca7, type: 2}
+  - {fileID: 11400000, guid: 1999757d1580c464d838c0dccf461ca7, type: 2}
+  - {fileID: 11400000, guid: e81a24d2a1a9a9a49baee15722c560ce, type: 2}
+  - {fileID: 11400000, guid: 15b040ec145ee2749b897c8cab9505f5, type: 2}
+  - {fileID: 11400000, guid: f6f009e177368d744b1251f72e8d4c64, type: 2}
